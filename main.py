@@ -117,6 +117,7 @@ def main():
             if filepath in known_files:
                 continue
 
+
             # Обработка
             try:
                 with open(filepath, 'r') as src, open(GLOBAL_LOG_FILE, 'a') as dst:
@@ -127,6 +128,7 @@ def main():
             except Exception as e:
                 print(f"Ошибка при обработке {filepath}: {e}")
                 continue
+
 
             # Добавляем в базу
             known_files.add(filepath)
